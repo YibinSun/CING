@@ -1,0 +1,10 @@
+method,dataset,coverage,NMPIW
+MVP,superconductivity,99.83,145.14
+PID,superconductivity,99.76,141.51
+SAOCP,superconductivity,99.83,145.14
+ACI,superconductivity,94.85,35.13
+AgACI,superconductivity,99.76,141.51
+Logarithm ,superconductivity,96.34,44.5
+HLI,superconductivity,96.35,44.5
+Linear,superconductivity,95.9,41.85
+MVE,superconductivity,96.54,45.82

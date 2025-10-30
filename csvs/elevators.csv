@@ -1,0 +1,10 @@
+method,dataset,coverage,NMPIW
+MVP,elevators,91.15,103.47
+PID,elevators,91.2,88.53
+SAOCP,elevators,91.15,103.47
+ACI,elevators,95.0,1829.47
+AgACI,elevators,91.21,75.93
+Logarithm ,elevators,97.85,5.61
+HLI,elevators,97.51,5.37
+Linear,elevators,96.64,4.76
+MVE,elevators,98.17,6.34

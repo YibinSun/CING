@@ -1,0 +1,10 @@
+method,dataset,coverage,NMPIW
+MVP,cpu_activity,99.65,175.57
+PID,cpu_activity,99.11,161.25
+SAOCP,cpu_activity,99.65,175.57
+ACI,cpu_activity,94.79,57.77
+AgACI,cpu_activity,99.11,161.25
+Logarithm ,cpu_activity,97.6,23.75
+HLI,cpu_activity,97.23,23.17
+Linear,cpu_activity,96.36,20.48
+MVE,cpu_activity,98.44,27.0

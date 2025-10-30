@@ -1,0 +1,10 @@
+method,dataset,coverage,NMPIW
+MVP,hamilton_energy_price,99.91,1264.09
+PID,hamilton_energy_price,99.91,1250.62
+SAOCP,hamilton_energy_price,99.91,1264.09
+ACI,hamilton_energy_price,94.58,54.66
+AgACI,hamilton_energy_price,99.91,1250.62
+Logarithm ,hamilton_energy_price,97.27,3.88
+HLI,hamilton_energy_price,97.22,3.83
+Linear,hamilton_energy_price,96.72,3.46
+MVE,hamilton_energy_price,97.45,4.2

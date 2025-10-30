@@ -1,0 +1,10 @@
+method,dataset,coverage,NMPIW
+MVP,naval_propulsion_plant,91.36,483.08
+PID,naval_propulsion_plant,91.5,655.52
+SAOCP,naval_propulsion_plant,91.36,483.08
+ACI,naval_propulsion_plant,95.1,11364.45
+AgACI,naval_propulsion_plant,91.35,588.24
+Logarithm ,naval_propulsion_plant,99.99,1.2
+HLI,naval_propulsion_plant,99.99,0.68
+Linear,naval_propulsion_plant,99.99,0.68
+MVE,naval_propulsion_plant,99.99,6.78

@@ -1,0 +1,10 @@
+method,dataset,coverage,NMPIW
+ACI,FriedmanGra,99.56,101.63
+AgACI,FriedmanGra,99.24,96.55
+MVP,FriedmanGra,99.56,101.63
+PID,FriedmanGra,94.99,80.57
+SAOCP,FriedmanGra,99.24,96.55
+Logarithm ,FriedmanGra,95.32,26.99
+HLI,FriedmanGra,95.4,27.13
+Linear,FriedmanGra,95.11,26.7
+MVE,FriedmanGra,95.92,27.96

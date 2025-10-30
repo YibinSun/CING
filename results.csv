@@ -1,0 +1,13 @@
+coverage,nmpiw,label
+87.66,38.86,mve_knn5
+88.27,39.32,mve_knn15
+89.76,31.05,mve_arf30
+89.45,30.84,mve_arf100
+88.87,31.15,mve_soknl30
+89.12,30.54,mve_soknl100
+93.82,53.44,adapi_knn5
+93.81,53.28,adapi_knn15
+94.04,40.93,adapi_arf30
+94.07,40.48,adapi_arf100
+94.1,41.0,adapi_soknl30
+94.01,39.08,adapi_soknl100

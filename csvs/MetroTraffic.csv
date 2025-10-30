@@ -1,0 +1,10 @@
+method,dataset,coverage,NMPIW
+ACI,MetroTraffic,99.95,191.31
+AgACI,MetroTraffic,99.95,190.39
+MVP,MetroTraffic,99.95,191.31
+PID,MetroTraffic,86.22,149.65
+SAOCP,MetroTraffic,99.95,190.39
+Logarithm ,MetroTraffic,95.71,86.26
+HLI,MetroTraffic,95.83,86.99
+Linear,MetroTraffic,88.54,95.26
+MVE,MetroTraffic,96.32,88.96

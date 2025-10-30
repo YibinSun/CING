@@ -1,0 +1,10 @@
+method,dataset,coverage,NMPIW
+ACI,ailerons,94.74,55.78
+AgACI,ailerons,93.18,49.85
+MVP,ailerons,94.74,55.78
+PID,ailerons,95.0,101.48
+SAOCP,ailerons,93.07,49.81
+Logarithm ,ailerons,95.4,28.97
+HLI,ailerons,95.37,29.18
+Linear,ailerons,95.11,28.31
+MVE,ailerons,95.16,28.71

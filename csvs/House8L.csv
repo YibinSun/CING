@@ -1,0 +1,10 @@
+method,dataset,coverage,NMPIW
+ACI,House8L,99.93,189.44
+AgACI,House8L,40.09,17.33
+MVP,House8L,99.93,189.44
+PID,House8L,77.89,40.22
+SAOCP,House8L,31.63,16.91
+Logarithm ,House8L,96.19,27.13
+HLI,House8L,96.17,27.27
+Linear,House8L,95.56,25.08
+MVE,House8L,96.61,28.83

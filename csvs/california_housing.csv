@@ -1,0 +1,10 @@
+method,dataset,coverage,NMPIW
+ACI,california_housing,99.87,184.06
+AgACI,california_housing,39.53,24.76
+MVP,california_housing,99.87,184.06
+PID,california_housing,78.07,50.53
+SAOCP,california_housing,31.62,19.44
+Logarithm ,california_housing,94.62,44.56
+HLI,california_housing,93.89,42.42
+Linear,california_housing,94.48,44.15
+MVE,california_housing,93.2,39.92

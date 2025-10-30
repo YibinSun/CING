@@ -1,0 +1,10 @@
+method,dataset,coverage,NMPIW
+ACI,abalone,99.6,103.43
+AgACI,abalone,99.47,81.91
+MVP,abalone,99.6,103.43
+PID,abalone,94.85,58.73
+SAOCP,abalone,99.47,81.91
+Logarithm ,abalone,95.3,30.92
+HLI,abalone,95.36,32.34
+Linear,abalone,95.1,30.69
+MVE,abalone,95.62,31.9

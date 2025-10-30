@@ -1,0 +1,10 @@
+method,dataset,coverage,NMPIW
+ACI,bike,99.58,242.05
+AgACI,bike,99.57,240.7
+MVP,bike,99.58,242.05
+PID,bike,90.74,134.35
+SAOCP,bike,99.57,240.7
+Logarithm ,bike,93.97,33.39
+HLI,bike,92.69,30.48
+Linear,bike,93.47,32.01
+MVE,bike,89.56,25.86

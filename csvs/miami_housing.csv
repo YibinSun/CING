@@ -1,0 +1,10 @@
+method,dataset,coverage,NMPIW
+MVP,miami_housing,96.2,284.09
+PID,miami_housing,34.72,15.5
+SAOCP,miami_housing,96.2,284.09
+ACI,miami_housing,78.82,37.18
+AgACI,miami_housing,30.64,14.19
+Logarithm ,miami_housing,97.37,27.42
+HLI,miami_housing,97.02,26.83
+Linear,miami_housing,97.19,24.93
+MVE,miami_housing,96.91,27.59

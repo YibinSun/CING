@@ -1,0 +1,10 @@
+method,dataset,coverage,NMPIW
+MVP,wave_energy,99.96,190.04
+PID,wave_energy,31.83,16.76
+SAOCP,wave_energy,99.96,190.04
+ACI,wave_energy,77.07,46.01
+AgACI,wave_energy,28.93,15.47
+Logarithm ,wave_energy,94.74,6.17
+HLI,wave_energy,94.28,5.96
+Linear,wave_energy,94.63,5.98
+MVE,wave_energy,94.75,6.47

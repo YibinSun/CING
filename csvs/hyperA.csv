@@ -1,0 +1,10 @@
+method,dataset,coverage,NMPIW
+MVP,hyperA,99.76,101.39
+PID,hyperA,99.56,97.03
+SAOCP,hyperA,99.76,101.39
+ACI,hyperA,95.0,69.36
+AgACI,hyperA,99.56,97.03
+Logarithm ,hyperA,94.68,17.11
+HLI,hyperA,94.18,16.63
+Linear,hyperA,94.62,17.02
+MVE,hyperA,94.17,16.68

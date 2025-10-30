@@ -1,0 +1,10 @@
+method,dataset,coverage,NMPIW
+ACI,FriedmanLea,99.59,102.58
+AgACI,FriedmanLea,99.31,98.88
+MVP,FriedmanLea,99.59,102.58
+PID,FriedmanLea,94.99,67.88
+SAOCP,FriedmanLea,99.31,98.88
+Logarithm ,FriedmanLea,94.78,22.0
+HLI,FriedmanLea,94.56,21.79
+Linear,FriedmanLea,94.63,21.81
+MVE,FriedmanLea,95.04,22.48
